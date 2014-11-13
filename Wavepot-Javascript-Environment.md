@@ -10,7 +10,7 @@ Functions that are recognized by the environment if they appear in the program.
 
 ### dsp
 
-    function dsp(time) {
+    export function dsp(time) {
         return sample;
     }
 

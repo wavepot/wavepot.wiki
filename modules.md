@@ -8,6 +8,7 @@
 * [opendsp/wavetable-osc](https://github.com/opendsp/wavetable-osc) – wavetable oscillator
 * [opendsp/osc](https://github.com/opendsp/osc) – various oscillators (sin, saw, ramp, tri, sqr, noise)
 * [opendsp/envelope](https://github.com/opendsp/envelope) – envelope
+* [potasmic/glitchr](https://github.com/potasmic/glitchr) - glitcher
 
 ## [Filters](#filters)
 

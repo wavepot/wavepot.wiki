@@ -1,14 +1,15 @@
-* [Generators](#generators)
-* [Filters](#filters)
 * [Delay](#delay)
+* [Filters](#filters)
+* [Generators](#generators)
+* [Harmony](#harmony)
 * [Reverb](#reverb)
+* [Sampling](#sampling)
+* [Sequencing](#sequencing)
 
-## [Generators](#generators)
+## [Delay](#delay)
 
-* [opendsp/wavetable-osc](https://github.com/opendsp/wavetable-osc) – wavetable oscillator
-* [opendsp/osc](https://github.com/opendsp/osc) – various oscillators (sin, saw, ramp, tri, sqr, noise)
-* [opendsp/envelope](https://github.com/opendsp/envelope) – envelope
-* [potasmic/glitchr](https://github.com/potasmic/glitchr) - glitcher
+* [opendsp/allpass](https://github.com/opendsp/allpass) – all pass filter
+* [opendsp/delay](https://github.com/opendsp/delay) – feedback delay
 
 ## [Filters](#filters)
 
@@ -21,10 +22,29 @@
 * [opendsp/filter](https://github.com/opendsp/filter) – one pole filter
 * [opendsp/prewarp](https://github.com/opendsp/prewarp) – prewarp frequency
 
-## [Delay](#delay)
+## [Generators](#generators)
 
-* [opendsp/delay](https://github.com/opendsp/delay) – feedback delay
+* [opendsp/wavetable-osc](https://github.com/opendsp/wavetable-osc) – wavetable oscillator
+* [opendsp/osc](https://github.com/opendsp/osc) – various oscillators (sin, saw, ramp, tri, sqr, noise)
+* [opendsp/envelope](https://github.com/opendsp/envelope) – envelope
+* [potasmic/glitchr](https://github.com/potasmic/glitchr) - glitcher
+* [stagas/adsr](https://github.com/stagas/adsr) – low level adsr envelope
+
+## [Harmony](#harmony)
+
+* [stagas/scales](https://github.com/stagas/scales) – musical scales
+* [stagas/chords](https://github.com/stagas/chords) – chords generator
+* [stagas/chords-of](https://github.com/stagas/chords-of) – generate all chords of a scale
+* [stagas/progr](https://github.com/stagas/progr) – seedable random chord progression generator
 
 ## [Reverb](#reverb)
 
 * [opendsp/freeverb](https://github.com/opendsp/freeverb) – freeverb
+
+## [Sampling](#sampling)
+
+* [stagas/sampler](https://github.com/stagas/sampler) – polyphonic sampler
+
+## [Sequencing](#sequencing)
+
+* [stagas/chord](https://github.com/stagas/chord) – chord player

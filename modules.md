@@ -37,6 +37,7 @@
 * [stagas/chords](https://github.com/stagas/chords) – chords generator
 * [stagas/chords-of](https://github.com/stagas/chords-of) – generate all chords of a scale
 * [stagas/progr](https://github.com/stagas/progr) – seedable random chord progression generator
+* [opendsp/note](https://github.com/opendsp/note) - midi to Hz
 
 ## [Reverb](#reverb)
 

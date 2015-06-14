@@ -46,6 +46,7 @@
 ## [Sampling](#sampling)
 
 * [stagas/sampler](https://github.com/stagas/sampler) – polyphonic sampler
+* [opendsp/bitter](https://github.com/opendsp/bitter) – sample bit-depth reduction
 
 ## [Sequencing](#sequencing)
 

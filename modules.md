@@ -2,6 +2,7 @@
 * [Filters](#filters)
 * [Generators](#generators)
 * [Harmony](#harmony)
+* [Modulator](#modulator)
 * [Reverb](#reverb)
 * [Sampling](#sampling)
 * [Sequencing](#sequencing)
@@ -38,6 +39,9 @@
 * [stagas/chords-of](https://github.com/stagas/chords-of) – generate all chords of a scale
 * [stagas/progr](https://github.com/stagas/progr) – seedable random chord progression generator
 * [opendsp/note](https://github.com/opendsp/note) - midi to Hz
+
+## [Modulator](#modulator)
+* [stai12/phase-modulator](https://github.com/stai12/phase-modulator) - Phase Modulator (takes 2 input)
 
 ## [Reverb](#reverb)
 

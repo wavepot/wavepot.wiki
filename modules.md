@@ -41,7 +41,7 @@
 * [opendsp/note](https://github.com/opendsp/note) - midi to Hz
 
 ## [Modulator](#modulator)
-* [stai12/phase-modulator](https://github.com/stai12/phase-modulator) - Phase Modulator (takes 2 input)
+* [stai12/phase-modulator](https://github.com/stai12/PhaseModulator) - Phase Modulator (takes 2 input)
 
 ## [Reverb](#reverb)
 
